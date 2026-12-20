@@ -20,5 +20,3 @@ Where should CoreLife Eatery open new Florida locations? Existing locations were
 
 ## Tools
 Python, pandas, scikit-learn clustering, Foursquare API, geocoding, Jupyter.
-
-Author: David Rintoul. Portfolio: https://davidrintoul.info
